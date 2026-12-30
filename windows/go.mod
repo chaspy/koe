@@ -1,6 +1,6 @@
 module github.com/chaspy/koe/windows
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/getlantern/systray v1.2.2
